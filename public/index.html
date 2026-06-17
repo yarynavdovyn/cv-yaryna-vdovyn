@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yaryna Vdovyn - CV</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <button id="theme-toggle" class="theme-btn">🌙 Dark Mode</button>
+
+    <div class="cv-container">
+        <aside class="sidebar">
+            <div class="profile-section">
+                <img src="my-photo.png" alt="Yaryna Vdovyn" class="profile-placeholder" style="object-fit: cover;">
+                <h1>Yaryna Vdovyn</h1>
+                <h2>Business Assistant</h2>
+            </div>
+
+            <div class="sidebar-section">
+                <h3>Personal</h3>
+                <p><strong>Address:</strong> Lviv</p>
+                <p><strong>Email:</strong> <a href="mailto:yaryna.vdovyn@gmail.com">yaryna.vdovyn@gmail.com</a></p>
+                <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/yaryna-vdovyn/" target="_blank">yaryna-vdovyn</a></p>
+            </div>
+
+            <div class="sidebar-section">
+                <h3>Interests</h3>
+                <ul>
+                    <li>UI/UX Design</li>
+                    <li>AI in Business</li>
+                    <li>Music Production</li>
+                    <li>Beatmaking</li>
+                </ul>
+            </div>
+
+            <div class="sidebar-section">
+                <h3>Languages</h3>
+                <ul>
+                    <li><strong>English:</strong> C1</li>
+                    <li><strong>German:</strong> A2</li>
+                    <li><strong>Ukrainian:</strong> Native</li>
+                </ul>
+            </div>
+
+            <div class="sidebar-section">
+                <h3>Skills</h3>
+                <div class="skills-tags">
+                    <span>Google Workspace</span>
+                    <span>Microsoft 365</span>
+                    <span>Notion</span>
+                    <span>Jira</span>
+                    <span>Trello</span>
+                    <span>AI Tools</span>
+                    <span>n8n</span>
+                    <span>Figma</span>
+                    <span>Canva</span>
+                    <span>Python</span>
+                    <span>Web Development</span>
+                </div>
+            </div>
+
+            <button id="open-contact-btn" class="contact-trigger-btn">Contact Me</button>
+        </aside>
+
+        <main class="main-content">
+            <section class="content-section">
+                <p class="summary-text">Proactive Business Assistant specializing in the IT and mobile application sectors. Skilled in lead generation, marketing, operations management and talent acquisition. Passionate about aligning technical solutions with business goals to deliver measurable growth.</p>
+            </section>
+
+            <section class="content-section">
+                <h3 class="section-title">Work experience</h3>
+                
+                <div class="experience-item">
+                    <div class="experience-header">
+                        <h4>Business Assistant</h4>
+                        <span class="date">Oct 2025 - Jul 2026</span>
+                    </div>
+                    <p class="company">LYQX, Remote</p>
+                    <ul class="duties-list">
+                        <li>Managed daily tasks, including creating documentation, writing guides, setting up portfolios and automating workflows.</li>
+                        <li>Analyzed company analytics and generated team performance reports to support the CEO in strategic decision-making.</li>
+                        <li>Found and engaged potential clients across LinkedIn, Behance, Dribbble and Contra.</li>
+                        <li>Prepared, published and promoted project cases on Behance, Dribbble and Contra.</li>
+                        <li>Wrote articles for the LinkedIn company newsletter.</li>
+                        <li>Organized the hiring process: posted job vacancies, screened candidates, conducted interviews and reviewed test tasks.</li>
+                        <li>Established new business partnerships and maintained active communication with existing partners.</li>
+                    </ul>
+                </div>
+
+                <div class="experience-item">
+                    <div class="experience-header">
+                        <h4>Freelance Writer</h4>
+                        <span class="date">Feb 2023 - Oct 2025</span>
+                    </div>
+                    <p class="company">Na5ku, Remote</p>
+                    <ul class="duties-list">
+                        <li>Wrote various types of student papers and assignments on demand.</li>
+                        <li>Prepared originality reports to ensure all written work was unique and plagiarism-free.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h3 class="section-title">Education and Qualifications</h3>
+                
+                <div class="education-item">
+                    <div class="education-header">
+                        <h4>Master's degree</h4>
+                        <span class="date">Sept 2025 - Dec 2026</span>
+                    </div>
+                    <p class="university">Ivan Franko National University of Lviv</p>
+                    <p class="degree-details">English Philology, Faculty of Foreign Languages</p>
+                </div>
+
+                <div class="education-item">
+                    <div class="education-header">
+                        <h4>Bachelor's degree</h4>
+                        <span class="date">Sept 2024 - Jun 2028</span>
+                    </div>
+                    <p class="university">Lviv Polytechnic National University</p>
+                    <p class="degree-details">Cybersecurity</p>
+                </div>
+
+                <div class="education-item">
+                    <div class="education-header">
+                        <h4>Bachelor's degree</h4>
+                        <span class="date">Sept 2021 - Jun 2025</span>
+                    </div>
+                    <p class="university">Ivan Franko National University of Lviv</p>
+                    <p class="degree-details">English Philology, Faculty of Foreign Languages</p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <div id="contact-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Send me a message</h2>
+            <form id="feedback-form">
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="4" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
